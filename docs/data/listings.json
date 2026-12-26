@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:58:50+00:00",
+ "updated_at": "2026-12-26T05:58:58+00:00",
  "sources": {
   "ptt": {
    "name": "PTT CarShop",
@@ -34,7 +34,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-24T13:57:58+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -60,7 +60,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-24T13:57:58+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -79,14 +79,16 @@
    "mileage_km": 50000,
    "location": "台南市",
    "description": "年產 2.0L 2.0L 【欣榮汽車】2017年 MAZDA MX-5 ND1 軟頂自排",
-   "images": [],
+   "images": [
+    "https://photo.8891.com.tw/2026/12/23/17980038845904591277.jpg"
+   ],
    "seller": null,
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-23T23:00:57+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [],
    "status": "active"
@@ -107,7 +109,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-22T14:08:09+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -133,7 +135,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-21T15:30:54+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [],
    "status": "active"
@@ -154,7 +156,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-17T05:57:11+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [],
    "status": "active"
@@ -175,7 +177,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-16T08:37:33+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -204,7 +206,7 @@
    "generation": "ND",
    "first_seen": "2026-12-14T14:14:52+00:00",
    "last_seen": "2026-12-24T22:58:59+00:00",
-   "missed": 3,
+   "missed": 4,
    "price_history": [
     {
      "date": "2026-12-16T08:37:33+00:00",
@@ -233,7 +235,7 @@
    "generation": "ND",
    "first_seen": "2026-12-14T14:14:52+00:00",
    "last_seen": "2026-12-22T23:11:18+00:00",
-   "missed": 9,
+   "missed": 10,
    "price_history": [
     {
      "date": "2026-12-14T14:14:52+00:00",
@@ -259,7 +261,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-13T04:31:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -278,16 +280,14 @@
    "mileage_km": 57300,
    "location": "台北市",
    "description": "年產 2.0 2.0L 市場唯一自排",
-   "images": [
-    "https://photo.8891.com.tw/2026/12/08/17967164731113357631.jpg"
-   ],
+   "images": [],
    "seller": null,
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-13T04:31:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [],
    "status": "active"
@@ -309,7 +309,7 @@
    "generation": "ND",
    "first_seen": "2026-12-11T15:13:07+00:00",
    "last_seen": "2026-12-13T21:43:45+00:00",
-   "missed": 31,
+   "missed": 32,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-12-15T13:59:34+00:00"
@@ -332,7 +332,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-12-08T02:05:46+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -351,14 +351,16 @@
    "mileage_km": 22000,
    "location": "桃園市",
    "description": "年產 2.0L MT RS 2.0L 2023/24 MX5 RS 全車原鈑件 原廠保養 一手車內外極美 敞篷小跑車",
-   "images": [],
-   "seller": null,
+   "images": [
+    "https://photo.8891.com.tw/2026/11/28/17958398075974277231.jpg"
+   ],
+   "seller": "車冠汽車商行",
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-06T20:35:27+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -378,13 +380,13 @@
    "location": "台北市",
    "description": "年產 2.0L MT Red Top 2.0L 2023 MAZDA MX-5 ND2 6MT 短彈簧升級 跑2.3萬 樂高汽車",
    "images": [],
-   "seller": "樂高汽車",
+   "seller": null,
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-05T20:33:42+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [],
    "status": "active"
@@ -405,7 +407,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-12-04T20:54:40+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -435,7 +437,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-30T08:29:30+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -461,7 +463,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-30T08:29:30+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -496,7 +498,7 @@
    "generation": "ND",
    "first_seen": "2026-11-28T20:09:36+00:00",
    "last_seen": "2026-11-28T20:09:36+00:00",
-   "missed": 53,
+   "missed": 54,
    "price_history": [
     {
      "date": "2026-11-28T20:09:36+00:00",
@@ -515,16 +517,14 @@
    "mileage_km": 22000,
    "location": "桃園市",
    "description": "年產 2.0L MT RS 2.0L 實車刊登｜MX5 RS 6MT ND2｜一手車｜低里程｜原鈑件｜準新車氣氛",
-   "images": [
-    "https://photo.8891.com.tw/2026/11/26/17956779333907153885.jpg"
-   ],
-   "seller": "車冠汽車精選好店",
+   "images": [],
+   "seller": null,
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-28T07:54:21+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -554,7 +554,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-27T08:39:49+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -585,7 +585,7 @@
    "generation": "ND",
    "first_seen": "2026-11-27T08:39:49+00:00",
    "last_seen": "2026-12-08T18:36:23+00:00",
-   "missed": 38,
+   "missed": 39,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-12-10T03:09:32+00:00"
@@ -600,13 +600,13 @@
    "location": "桃園市",
    "description": "年產 2.0L MT RS 2.0L 總代理RS MT手排，新車保固中，原廠保養，原版件，升級跑車椅 ｜貝士登避震器！",
    "images": [],
-   "seller": null,
+   "seller": "車冠汽車",
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-26T08:25:04+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -637,7 +637,7 @@
    "generation": "ND",
    "first_seen": "2026-11-26T08:25:04+00:00",
    "last_seen": "2026-12-24T06:11:50+00:00",
-   "missed": 5,
+   "missed": 6,
    "price_history": [
     {
      "date": "2026-11-26T08:25:04+00:00",
@@ -664,7 +664,7 @@
    "generation": "ND",
    "first_seen": "2026-11-26T08:25:04+00:00",
    "last_seen": "2026-12-08T18:36:23+00:00",
-   "missed": 38,
+   "missed": 39,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-12-10T03:09:32+00:00"
@@ -687,7 +687,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-25T21:45:11+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -714,7 +714,7 @@
    "generation": "ND",
    "first_seen": "2026-11-24T22:29:31+00:00",
    "last_seen": "2026-12-24T06:11:50+00:00",
-   "missed": 5,
+   "missed": 6,
    "price_history": [
     {
      "date": "2026-11-24T22:29:31+00:00",
@@ -733,16 +733,14 @@
    "mileage_km": 40000,
    "location": "雲林縣",
    "description": "年產 2.0L MT Red Top 2.0L 2022年 MX5 ND2 手排 軟頂 原鈑件 認證",
-   "images": [
-    "https://photo.8891.com.tw/2026/11/23/17954334157784986690.jpg"
-   ],
-   "seller": "銧海國際車業",
+   "images": [],
+   "seller": null,
    "posted_at": null,
    "source": "8891",
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-24T09:58:01+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -779,7 +777,7 @@
    "generation": "ND",
    "first_seen": "2026-11-24T09:58:01+00:00",
    "last_seen": "2026-12-23T06:07:59+00:00",
-   "missed": 8,
+   "missed": 9,
    "price_history": [
     {
      "date": "2026-11-24T09:58:01+00:00",
@@ -806,7 +804,7 @@
    "generation": "ND",
    "first_seen": "2026-11-24T09:58:01+00:00",
    "last_seen": "2026-12-02T02:41:36+00:00",
-   "missed": 48,
+   "missed": 49,
    "price_history": [
     {
      "date": "2026-11-24T09:58:01+00:00",
@@ -834,7 +832,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -854,8 +852,8 @@
    "title": "Mazda MX-5 2022年",
    "price": 108.0,
    "year": 2022,
-   "mileage_km": 46367,
-   "location": "雲林縣",
+   "mileage_km": null,
+   "location": null,
    "description": "2022年 MX5 ND2 手排 軟頂 原鈑件 認證車， 《銧海國際車業》專營各式中古車買賣代步車 改裝車 性能車 買賣高價收購各式車輛購車 改裝 保養 一條龍的專業服務 雲林縣斗六市大學路二段33-1號吳小姐0916-591-006Line ID : ooxx0981 店內車輛流動速度快賞車務必先 電話/LINE …",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe30455974984.jpg"
@@ -866,7 +864,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -901,7 +899,7 @@
    "generation": "ND",
    "first_seen": "2026-11-20T20:25:34+00:00",
    "last_seen": "2026-12-08T02:05:46+00:00",
-   "missed": 39,
+   "missed": 40,
    "price_history": [
     {
      "date": "2026-11-20T20:25:34+00:00",
@@ -930,7 +928,7 @@
    "generation": "ND",
    "first_seen": "2026-11-19T07:31:28+00:00",
    "last_seen": "2026-12-10T03:09:32+00:00",
-   "missed": 36,
+   "missed": 37,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-12-11T15:13:07+00:00"
@@ -952,7 +950,7 @@
    "generation": "ND",
    "first_seen": "2026-11-18T20:35:47+00:00",
    "last_seen": "2026-11-26T08:25:04+00:00",
-   "missed": 58,
+   "missed": 59,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-11-27T08:39:49+00:00"
@@ -976,7 +974,7 @@
    "generation": "ND",
    "first_seen": "2026-11-13T19:45:43+00:00",
    "last_seen": "2026-12-13T04:31:45+00:00",
-   "missed": 32,
+   "missed": 33,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-12-14T14:14:52+00:00"
@@ -999,7 +997,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-11T19:38:48+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1028,7 +1026,7 @@
    "generation": "ND",
    "first_seen": "2026-11-06T19:29:53+00:00",
    "last_seen": "2026-12-05T20:33:42+00:00",
-   "missed": 43,
+   "missed": 44,
    "price_history": [],
    "status": "gone",
    "gone_at": "2026-12-06T20:35:27+00:00"
@@ -1049,7 +1047,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-03T14:21:09+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1079,7 +1077,7 @@
    "source_name": "8891",
    "generation": "ND",
    "first_seen": "2026-11-02T06:11:44+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [],
    "status": "active"
@@ -1103,7 +1101,7 @@
    "generation": "ND",
    "first_seen": "2026-11-01T13:29:20+00:00",
    "last_seen": "2026-12-01T02:14:21+00:00",
-   "missed": 49,
+   "missed": 50,
    "price_history": [
     {
      "date": "2026-11-01T13:29:20+00:00",
@@ -1119,8 +1117,8 @@
    "title": "Mazda MX-5 2017年",
    "price": 88.0,
    "year": 2017,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 100000,
+   "location": "雲林縣",
    "description": "2017年 硬頂自排MX5 認證車/保證實車實價，硬頂敞篷MX-5正2017年 Mazda MX-5 RF里程10萬 認證升級Carplay 內外漂亮 ------------------------------------------------------------------------- 《銧海國際車業》專…",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe30455553544.jpeg"
@@ -1131,7 +1129,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-31T21:38:39+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1160,7 +1158,7 @@
    "generation": "ND",
    "first_seen": "2026-10-29T22:47:33+00:00",
    "last_seen": "2026-11-27T21:20:55+00:00",
-   "missed": 55,
+   "missed": 56,
    "price_history": [
     {
      "date": "2026-10-29T22:47:33+00:00",
@@ -1189,7 +1187,7 @@
    "generation": "ND",
    "first_seen": "2026-10-26T13:09:05+00:00",
    "last_seen": "2026-12-24T13:57:58+00:00",
-   "missed": 4,
+   "missed": 5,
    "price_history": [
     {
      "date": "2026-10-26T13:09:05+00:00",
@@ -1220,7 +1218,7 @@
    "generation": "ND",
    "first_seen": "2026-10-14T17:14:40+00:00",
    "last_seen": "2026-11-25T21:45:11+00:00",
-   "missed": 59,
+   "missed": 60,
    "price_history": [
     {
      "date": "2026-10-14T17:14:40+00:00",
@@ -1247,7 +1245,7 @@
    "generation": "ND",
    "first_seen": "2026-10-11T12:55:10+00:00",
    "last_seen": "2026-12-10T03:09:32+00:00",
-   "missed": 36,
+   "missed": 37,
    "price_history": [
     {
      "date": "2026-10-11T12:55:10+00:00",
@@ -1287,7 +1285,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-08T23:23:24+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1314,7 +1312,7 @@
    "generation": "ND",
    "first_seen": "2026-09-29T12:57:33+00:00",
    "last_seen": "2026-11-28T07:54:21+00:00",
-   "missed": 54,
+   "missed": 55,
    "price_history": [
     {
      "date": "2026-09-29T12:57:33+00:00",
@@ -1351,7 +1349,7 @@
    "generation": "ND",
    "first_seen": "2026-09-27T12:07:11+00:00",
    "last_seen": "2026-11-25T21:45:11+00:00",
-   "missed": 59,
+   "missed": 60,
    "price_history": [
     {
      "date": "2026-09-27T12:07:11+00:00",
@@ -1383,7 +1381,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1411,7 +1409,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1427,8 +1425,8 @@
    "title": "Mazda MX-5 2018年",
    "price": 93.8,
    "year": 2018,
-   "mileage_km": 41646,
-   "location": "台南市",
+   "mileage_km": null,
+   "location": null,
    "description": "MX-5 RF 全車原鈑件 只跑4萬1千多公里 重點還送你7777鐵支牌，入庫市場不多2018年 MAZDA MX-5 RF全車原鈑件 只跑4萬1千多公里重點還送你7777鐵支牌!!",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe10355690106.jpg"
@@ -1439,7 +1437,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1455,8 +1453,8 @@
    "title": "Mazda MX-5 2.0 SKY-G RS (ND) 2023年",
    "price": 128.8,
    "year": 2023,
-   "mileage_km": 20000,
-   "location": "桃園市",
+   "mileage_km": null,
+   "location": null,
    "description": "LINE chencar1216 臉書搜尋 老陳ㄟ優質車庫，",
    "images": [
     "https://image.abccar.com.tw/carimages/images/639128999010581553yR25p2.jpg"
@@ -1467,7 +1465,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1495,7 +1493,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-25T22:58:50+00:00",
+   "last_seen": "2026-12-26T05:58:58+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1524,7 +1522,7 @@
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
    "last_seen": "2026-12-01T02:14:21+00:00",
-   "missed": 48,
+   "missed": 49,
    "price_history": [
     {
      "date": "2026-09-23T10:45:45+00:00",
