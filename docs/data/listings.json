@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:32:06+00:00",
+ "updated_at": "2026-12-29T07:13:33+00:00",
  "sources": {
   "ptt": {
    "name": "PTT CarShop",
@@ -8,8 +8,9 @@
   },
   "8891": {
    "name": "8891",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "這一輪抓到 0 筆，網站可能改版了"
   },
   "abccar": {
    "name": "abc好車網",
@@ -365,7 +366,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-12-08T02:05:46+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -535,7 +536,7 @@
    "generation": "ND",
    "first_seen": "2026-11-28T20:09:36+00:00",
    "last_seen": "2026-11-28T20:09:36+00:00",
-   "missed": 61,
+   "missed": 62,
    "price_history": [
     {
      "date": "2026-11-28T20:09:36+00:00",
@@ -716,8 +717,8 @@
    "title": "Mazda MX-5 2023年",
    "price": 128.0,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 24000,
+   "location": "桃園市",
    "description": "2023 Mazda MX-5 2.0 RF◆硬頂敞篷，★保證有車 絕對實車實價★務必先來電詢問車是否還在【0926104478 白經理 Tony】 《2023 Mazda MX-5 2.0 RF》『2023/10月出廠』『里程:2.4km』◆硬頂敞篷—————————————————【完整車輛配備內容:】 銷售業務…",
    "images": [
     "https://image.abccar.com.tw/hot/cwhc12175980341.jpg"
@@ -728,7 +729,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-25T21:45:11+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -861,8 +862,8 @@
    "title": "Mazda MX-5 2.0 SKY-G RS (ND) 2023年",
    "price": 129.8,
    "year": 2023,
-   "mileage_km": 10500,
-   "location": "新北市",
+   "mileage_km": null,
+   "location": null,
    "description": "ADV輪圈 HKS尾段 短彈簧 Recaro座椅 Bilstein避震 防傾桿，銷售專員 – 羅先生賞車專線 : 0981-823-888LINE ID : 93490734------------------2023 Mazda MX5 RS 藍頂手排實跑1萬 原鈑件 原廠品皆在ADVAN輪圈、HKS排氣管尾段EI…",
    "images": [
     "https://image.abccar.com.tw/carimages/images/639310740811386348O8BenR.jpg"
@@ -873,7 +874,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -905,7 +906,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1004,8 +1005,8 @@
    "title": "Mazda MX-5 2023年",
    "price": 119.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 60428,
+   "location": "彰化縣",
    "description": "2023 MX-5 軟頂敞篷 雙前跑車電熱椅 免鑰匙解鎖 定速 倒車顯影 盲，HOT 鴨哥車業專營認證中古車 讓你買的開心 用得安心 🚩 鴨哥車業🏠 店址：彰化縣員林市莒光路269號📞 24小時專線：0932808788 、 0987058532👥 Line : 816600 、tim00254v",
    "images": [
     "https://image.abccar.com.tw/hot/cwhd20676015808.png"
@@ -1016,7 +1017,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-11T19:38:48+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1138,8 +1139,8 @@
    "title": "Mazda MX-5 2017年",
    "price": 88.0,
    "year": 2017,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 100000,
+   "location": "雲林縣",
    "description": "2017年 硬頂自排MX5 認證車/保證實車實價，硬頂敞篷MX-5正2017年 Mazda MX-5 RF里程10萬 認證升級Carplay 內外漂亮 ------------------------------------------------------------------------- 《銧海國際車業》專…",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe30455553544.jpeg"
@@ -1150,7 +1151,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-31T21:38:39+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1238,8 +1239,8 @@
    "title": "Mazda MX-5 2.0 SKY-G (ND) 2023年",
    "price": 82.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 26000,
+   "location": "桃園市",
    "description": "",
    "images": [
     "https://image.abccar.com.tw/carimages/images/639242339697696221FM0gJd.jpg"
@@ -1250,7 +1251,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-08T23:23:24+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1301,8 +1302,8 @@
    "title": "MAZDA MX-5 2.0 RF Skyactiv-G 2023年",
    "price": 84.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 20000,
+   "location": "桃園市",
    "description": "FB搜尋【小翌嚴選車庫】 全額貸專案 0元交車方案 ，<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://image.abccar.com.tw/carimages/images/f4b2d97af0a…",
    "images": [
     "https://image.abccar.com.tw/carimages/images/5092cc2d9e3cf0eeca36c01e9615a61f.jpg"
@@ -1313,7 +1314,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1341,7 +1342,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1369,7 +1370,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1385,8 +1386,8 @@
    "title": "Mazda MX-5 2.0 SKY-G RS (ND) 2023年",
    "price": 128.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 20000,
+   "location": "桃園市",
    "description": "LINE chencar1216 臉書搜尋 老陳ㄟ優質車庫，",
    "images": [
     "https://image.abccar.com.tw/carimages/images/639128999010581553yR25p2.jpg"
@@ -1397,7 +1398,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1413,8 +1414,8 @@
    "title": "MAZDA MX-5 2.0 RF Skyactiv-G 2023年",
    "price": 99.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 8000,
+   "location": "桃園市",
    "description": "FB 搜尋5G車庫最速服務 專業貸款專家 誠信為本 0982450290，",
    "images": [
     "https://image.abccar.com.tw/carimages/images/639034758804404737l6i3vZ.jpg"
@@ -1425,7 +1426,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-28T22:32:06+00:00",
+   "last_seen": "2026-12-29T07:13:33+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1454,7 +1455,7 @@
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
    "last_seen": "2026-12-01T02:14:21+00:00",
-   "missed": 56,
+   "missed": 57,
    "price_history": [
     {
      "date": "2026-09-23T10:45:45+00:00",
