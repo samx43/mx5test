@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:00:15+00:00",
+ "updated_at": "2026-12-30T06:36:14+00:00",
  "sources": {
   "ptt": {
    "name": "PTT CarShop",
@@ -366,7 +366,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-12-08T02:05:46+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -514,37 +514,6 @@
     }
    ],
    "status": "active"
-  },
-  {
-   "id": "ptt-M.1795315673.A.F63",
-   "url": "https://www.ptt.cc/bbs/CarShop/M.1795315673.A.F63.html",
-   "title": "2017 MX5",
-   "price": 66.0,
-   "year": 2017,
-   "mileage_km": null,
-   "location": "台中五權火車站",
-   "description": "車款型式/排氣量：MX-5 RF 旗艦型 硬頂版 / 1998｜顏色/排檔形式：白色/自排/方向盤換檔快撥片｜原使用情形：自用三手",
-   "images": [
-    "https://i.mopix.cc/A6n1nJ.jpg",
-    "https://i.mopix.cc/tVO5SV.jpg",
-    "https://i.mopix.cc/H64MIe.jpg"
-   ],
-   "seller": "csro74530",
-   "posted_at": "2026-11-22T02:47:53+00:00",
-   "source": "ptt",
-   "source_name": "PTT CarShop",
-   "generation": "ND",
-   "first_seen": "2026-11-28T20:09:36+00:00",
-   "last_seen": "2026-11-28T20:09:36+00:00",
-   "missed": 63,
-   "price_history": [
-    {
-     "date": "2026-11-28T20:09:36+00:00",
-     "price": 66.0
-    }
-   ],
-   "status": "gone",
-   "gone_at": "2026-11-29T20:35:26+00:00"
   },
   {
    "id": "8891-4876496",
@@ -729,7 +698,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-25T21:45:11+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -874,7 +843,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -894,8 +863,8 @@
    "title": "Mazda MX-5 2022年",
    "price": 108.0,
    "year": 2022,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 46367,
+   "location": "雲林縣",
    "description": "2022年 MX5 ND2 手排 軟頂 原鈑件 認證車， 《銧海國際車業》專營各式中古車買賣代步車 改裝車 性能車 買賣高價收購各式車輛購車 改裝 保養 一條龍的專業服務 雲林縣斗六市大學路二段33-1號吳小姐0916-591-006Line ID : ooxx0981 店內車輛流動速度快賞車務必先 電話/LINE …",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe30455974984.jpg"
@@ -906,7 +875,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1005,8 +974,8 @@
    "title": "Mazda MX-5 2023年",
    "price": 119.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 60428,
+   "location": "彰化縣",
    "description": "2023 MX-5 軟頂敞篷 雙前跑車電熱椅 免鑰匙解鎖 定速 倒車顯影 盲，HOT 鴨哥車業專營認證中古車 讓你買的開心 用得安心 🚩 鴨哥車業🏠 店址：彰化縣員林市莒光路269號📞 24小時專線：0932808788 、 0987058532👥 Line : 816600 、tim00254v",
    "images": [
     "https://image.abccar.com.tw/hot/cwhd20676015808.png"
@@ -1017,7 +986,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-11T19:38:48+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1151,7 +1120,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-31T21:38:39+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1251,7 +1220,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-08T23:23:24+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1279,7 +1248,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1307,7 +1276,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1323,8 +1292,8 @@
    "title": "Mazda MX-5 2018年",
    "price": 93.8,
    "year": 2018,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 41646,
+   "location": "台南市",
    "description": "MX-5 RF 全車原鈑件 只跑4萬1千多公里 重點還送你7777鐵支牌，入庫市場不多2018年 MAZDA MX-5 RF全車原鈑件 只跑4萬1千多公里重點還送你7777鐵支牌!!",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe10355690106.jpg"
@@ -1335,7 +1304,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1363,7 +1332,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1391,7 +1360,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-29T20:00:15+00:00",
+   "last_seen": "2026-12-30T06:36:14+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1420,7 +1389,7 @@
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
    "last_seen": "2026-12-01T02:14:21+00:00",
-   "missed": 58,
+   "missed": 59,
    "price_history": [
     {
      "date": "2026-09-23T10:45:45+00:00",
