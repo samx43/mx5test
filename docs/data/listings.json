@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T19:36:54+00:00",
+ "updated_at": "2026-12-31T06:29:37+00:00",
  "sources": {
   "ptt": {
    "name": "PTT CarShop",
@@ -366,7 +366,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-12-08T02:05:46+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -686,8 +686,8 @@
    "title": "Mazda MX-5 2023年",
    "price": 128.0,
    "year": 2023,
-   "mileage_km": 24000,
-   "location": "桃園市",
+   "mileage_km": null,
+   "location": null,
    "description": "2023 Mazda MX-5 2.0 RF◆硬頂敞篷，★保證有車 絕對實車實價★務必先來電詢問車是否還在【0926104478 白經理 Tony】 《2023 Mazda MX-5 2.0 RF》『2023/10月出廠』『里程:2.4km』◆硬頂敞篷—————————————————【完整車輛配備內容:】 銷售業務…",
    "images": [
     "https://image.abccar.com.tw/hot/cwhc12175980341.jpg"
@@ -698,7 +698,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-25T21:45:11+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -843,7 +843,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -875,7 +875,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-23T23:57:18+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -986,7 +986,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-11-11T19:38:48+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1108,8 +1108,8 @@
    "title": "Mazda MX-5 2017年",
    "price": 88.0,
    "year": 2017,
-   "mileage_km": 100000,
-   "location": "雲林縣",
+   "mileage_km": null,
+   "location": null,
    "description": "2017年 硬頂自排MX5 認證車/保證實車實價，硬頂敞篷MX-5正2017年 Mazda MX-5 RF里程10萬 認證升級Carplay 內外漂亮 ------------------------------------------------------------------------- 《銧海國際車業》專…",
    "images": [
     "https://image.abccar.com.tw/hot/cwhe30455553544.jpeg"
@@ -1120,7 +1120,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-31T21:38:39+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1220,7 +1220,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-10-08T23:23:24+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1248,7 +1248,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1264,8 +1264,8 @@
    "title": "Mazda MX-5 2019年",
    "price": 99.0,
    "year": 2019,
-   "mileage_km": 80558,
-   "location": "桃園市",
+   "mileage_km": null,
+   "location": null,
    "description": "2019年 MAZDA MX-5 LED頭燈 1998cc 敞篷車 ，【熱銷中古車登場】親愛的網路買家們，你還在尋找一輛品質上乘、價格合理的中古車嗎？那麼，你來對地方了！我們這裡有一輛極具吸引力的MAZDA MX-5等待著你的到來。這輛車是2019年出廠的，行駛里程數為80,237，雖然已經有些年頭，但是經過專業的保…",
    "images": [
     "https://image.abccar.com.tw/hot/cwha10425726364.jpg"
@@ -1276,7 +1276,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1292,8 +1292,8 @@
    "title": "Mazda MX-5 2.0 SKY-G RS (ND) 2023年",
    "price": 128.8,
    "year": 2023,
-   "mileage_km": null,
-   "location": null,
+   "mileage_km": 20000,
+   "location": "桃園市",
    "description": "LINE chencar1216 臉書搜尋 老陳ㄟ優質車庫，",
    "images": [
     "https://image.abccar.com.tw/carimages/images/639128999010581553yR25p2.jpg"
@@ -1304,7 +1304,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1332,7 +1332,7 @@
    "source_name": "abc好車網",
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
-   "last_seen": "2026-12-30T19:36:54+00:00",
+   "last_seen": "2026-12-31T06:29:37+00:00",
    "missed": 0,
    "price_history": [
     {
@@ -1361,14 +1361,15 @@
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
    "last_seen": "2026-12-30T06:36:14+00:00",
-   "missed": 1,
+   "missed": 2,
    "price_history": [
     {
      "date": "2026-09-23T10:45:45+00:00",
      "price": 93.8
     }
    ],
-   "status": "active"
+   "status": "gone",
+   "gone_at": "2026-12-31T06:29:37+00:00"
   },
   {
    "id": "abccar-2340084",
@@ -1389,7 +1390,7 @@
    "generation": "ND",
    "first_seen": "2026-09-23T10:45:45+00:00",
    "last_seen": "2026-12-01T02:14:21+00:00",
-   "missed": 60,
+   "missed": 61,
    "price_history": [
     {
      "date": "2026-09-23T10:45:45+00:00",
